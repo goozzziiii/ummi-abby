@@ -1,0 +1,1 @@
+Upload index.html ke hosting static. Semua foto tertanam dalam HTML. Tidak perlu dependency. Periksa tautan Facebook, Shopee dan WhatsApp sebelum publikasi. Preview sosial bergambar membutuhkan URL gambar publik tambahan.
